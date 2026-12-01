@@ -1,0 +1,20 @@
+=== START ===
+descendants: 159 elements in 1.63 sec
+unique edits: 2
+CHOSEN: (L953, T928, R1540, B962)
+[P1_arabic_mixed] expected ascii: '\u0627\u062e\u062a\u0628\u0627\u0631 C \u0645\u0631\u062d\u0628\u0627 123'
+[P1_arabic_mixed] readback ascii: '123 \u0645\u0631\u062d\u0628\u0627 C\u0627\u062e\u062a\u0628\u0627\u0631 '
+[P1_arabic_mixed] equal after normalizing: False
+[P1_arabic_mixed] still foreground: True
+[P1_arabic_mixed] visual=y
+[P2_arabic_only] expected ascii: '\u0645\u0631\u062d\u0628\u0627 \u0628\u0643\u0645 \u0641\u064a \u0634\u0631\u0643\u0629 \u0633\u064a\u0643\u0627'
+[P2_arabic_only] readback ascii: '\u0645\u0631\u062d\u0628\u0627 \u0628\u0643\u0645 \u0641\u064a \u0634\u0631\u0643\u0629 \u0633\u064a\u0643\u0627'
+[P2_arabic_only] equal after normalizing: True
+[P2_arabic_only] still foreground: True
+[P2_arabic_only] visual=y
+[P3_multiline] expected ascii: '\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645\n\u0627\u0644\u0633\u0637\u0631 \u0627\u0644\u062b\u0627\u0646\u064a\nLine 3: SIKA + (test) {ok} ~'
+[P3_multiline] readback ascii: '\u0627\u0644\u0633\u0644\u0627\u0645 \u0639\u0644\u064a\u0643\u0645\n\u0627\u0644\u0633\u0637\u0631 \u0627\u0644\u062b\u0627\u0646\u064a\nLine 3: SIKA + (test) {ok} ~'
+[P3_multiline] equal after normalizing: True
+[P3_multiline] still foreground: True
+[P3_multiline] visual=y
+=== END (box cleared, nothing was sent) ===
