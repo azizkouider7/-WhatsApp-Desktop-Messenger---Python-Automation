@@ -1,0 +1,11 @@
+@"
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+sika_log.txt
+Reports/
+*.xlsx
+*.xlsm
+"@ | Out-File -Encoding utf8 .gitignore
